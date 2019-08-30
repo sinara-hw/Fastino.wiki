@@ -40,6 +40,10 @@
 - submit DAC data (all channels)
 - later option: interpolation ratio
 - later option: 2D arrays of a configurable subset of channels at given sample rate
+- later option: per-channel sine generation (e.g. for tickling)
+- later option: per-channel offsets in gateware (e.g. compensate stray fields without re-uploading shuttling waveforms) or composing waveforms
+- later option: per-channel clipping/limiting in gateware
+- later option: dynamic/configurable sample clock alignment to below the DAC granularity, i.e. variable sample phase
 ## Roadmap
 - Prototype serializer/deserializer on Kasli+Banker/Humpback
 - Measure RTIO/DMA/DRTIO throughput at 512b events
