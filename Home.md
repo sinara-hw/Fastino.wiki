@@ -7,8 +7,8 @@
 - Interface: single EEM (more EEM if there are pins and space)
     * CLK bit clock at e.g. 125 MHz
     * CS/frame/LDAC
-    * MISO for clock alignment/readback/configuration/version/identification (slow, at e.g. CLK/16, to not worry about round trip delays)
-    * MOSI0 for configuration/command/identification/masking/clear
+    * MISO for clock alignment/readback/checksum/configuration/version/identification (slow, at e.g. CLK/16, to not worry about round trip delays)
+    * MOSI0 for configuration/command/identification/masking/clear/checksum
     * MOSI1 DAC data DDR 250 Mb/s
     * MOSI2 DAC data DDR 250 Mb/s
     * MOSI3 DAC data DDR 250 Mb/s
