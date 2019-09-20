@@ -1,23 +1,14 @@
 # Fastino
 
 ## Specs
-- 32 channels, 2 M/s (1/512 ns) simultaneous, 16 bit: 1 Gb/s aggregate
+- 32 channels, 2 M/s simultaneous, 16 bit: 1 Gb/s aggregate
     - [AD5542ABCPZ](https://www.analog.com/media/en/technical-documentation/data-sheets/AD5512A_5542A.pdf) 1us settling time, >2.7 V
 - AFE/DAC: from Stabilizer, maybe modified, similar bandwidth, range
 - Interface: single EEM (more EEM if there are pins and space)
-    * CLK bit clock at e.g. 125 MHz
-    * CS/frame/LDAC
-    * MISO for clock alignment/readback/checksum/configuration/version/identification (slow, at e.g. CLK/16, to not worry about round trip delays)
-    * MOSI0 for configuration/command/identification/masking/clear/checksum
-    * MOSI1 DAC data DDR 250 Mb/s
-    * MOSI2 DAC data DDR 250 Mb/s
-    * MOSI3 DAC data DDR 250 Mb/s
-    * MOSI4 DAC data DDR 250 Mb/s
-- out-of-band channel to control:
-    - Data/clock/LDAC masking on channels for intervals to suppress digital feedthrough
-    - LEDs
-    - no contention between configuration and data
-    - Update rate on DAC masking: ~1 µs
+- Data/clock/LDAC masking on channels for intervals to suppress digital feedthrough
+- LEDs
+- no contention between configuration and data
+- Update rate on DAC masking: ~1 µs
 ## Components
 - HW specification/review/codesign/input
 - Phy layer of framed data at 1 Gb/s over multilane LVDS with slower return channel (1 EEM), serialization/deserialzation/framing
@@ -53,3 +44,7 @@
 - coredevice API
 
 ![](https://user-images.githubusercontent.com/4325054/48972328-2252a600-f028-11e8-95b8-f066d5e16c57.png)
+
+## Link prototype
+
+https://github.com/quartiq/fastino
