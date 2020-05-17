@@ -11,7 +11,7 @@ Design files (schematics, PCB layouts, BOMs) can be found at [Fastino/Releases](
 - Interface: single EEM (more EEM if there are pins and space)
 - Data/clock/LDAC masking on channels for intervals to suppress digital feedthrough
 - LEDs
-- no contention between configuration and data
+- No contention between configuration and data
 - Update rate on DAC masking: ~1 µs
 ## Components
 - HW specification/review/codesign/input
