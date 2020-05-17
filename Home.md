@@ -1,5 +1,9 @@
 # Fastino
 
+Fast 32-channel, 3MS/s per channel, 16bit DAC EEM card compatible with [Zotino](https://github.com/sinara-hw/Zotino/wiki).
+
+Design files (schematics, PCB layouts, BOMs) can be found at [Fastino/Releases](https://github.com/sinara-hw/Fastino/releases).
+
 ## Specs
 - 32 channels, 2 M/s simultaneous, 16 bit: 1 Gb/s aggregate
     - [AD5542ABCPZ](https://www.analog.com/media/en/technical-documentation/data-sheets/AD5512A_5542A.pdf) 1us settling time, >2.7 V
