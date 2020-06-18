@@ -48,7 +48,6 @@ Design files (schematics, PCB layouts, BOMs) can be found at [Fastino/Releases](
 - coredevice API
 
 ![](https://user-images.githubusercontent.com/4325054/71328165-d025d200-2512-11ea-804d-fd7cc5524b07.jpg)
-![](https://user-images.githubusercontent.com/4325054/48972328-2252a600-f028-11e8-95b8-f066d5e16c57.png)
 
 ## Link prototype
 
