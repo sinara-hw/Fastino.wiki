@@ -38,6 +38,8 @@ Design files (schematics, PCB layouts, BOMs) can be found at [Fastino/Releases](
 - later option: per-channel offsets in gateware (e.g. compensate stray fields without re-uploading shuttling waveforms) or composing waveforms
 - later option: per-channel clipping/limiting in gateware
 - later option: dynamic/configurable sample clock alignment to below the DAC granularity, i.e. variable sample phase
+## Noise Performance
+When suitably configured, Fastino has spur-free output signals in the 100 kHz to 5 MHz frequency range. Some noise characterisation mesurements with and without DAC updates can be found in the issue discussions. The issues [#56](https://github.com/sinara-hw/Fastino/issues/56), [#62](https://github.com/sinara-hw/Fastino/issues/62) and [#75](https://github.com/sinara-hw/Fastino/issues/75) show the noise perforamce of a couple Fastino revisions.
 ## Roadmap
 - Prototype serializer/deserializer on Kasli+Banker/Humpback
 - Measure RTIO/DMA/DRTIO throughput at 512b events
