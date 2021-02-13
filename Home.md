@@ -41,7 +41,10 @@ Gateware development at [QUARTIQ/fastino](https://github.com/quartiq/fastino)
 - later option: per-channel clipping/limiting in gateware
 - later option: dynamic/configurable sample clock alignment to below the DAC granularity, i.e. variable sample phase
 ## Noise Performance
-When suitably configured, Fastino has spur-free output signals in the 100 kHz to 5 MHz frequency range. Some noise characterisation mesurements with and without DAC updates can be found in the issue discussions. The issues [#56](https://github.com/sinara-hw/Fastino/issues/56), [#75](https://github.com/sinara-hw/Fastino/issues/75) and [#85](https://github.com/sinara-hw/Fastino/issues/85) show the noise perforamce of different Fastino revisions.
+When suitably configured, Fastino has spur-free output signals in the 100 kHz to 5 MHz frequency range. Noise characterisation mesurements with and without DAC updates can be found in the issue discussions. 
+- Suitable configurations for low noise performance are explored in [#56](https://github.com/sinara-hw/Fastino/issues/56). Though measured with Fastino v1.0, the measured noise characteristics are still applicable. The measurements also demonstrate how to reduce all noise-spurs in the 100 kHz to 5 MHz range (no digital updates). 
+- Digital updates cause measurable spurs in the Fastino analogue outputs. Fastino revisions v1.1 and v1.2 reduce the this digital to analogue crosstalk. Some measurements for Fastino revisions v1.0, v1.1 and v1.2 are found in [#62](https://github.com/sinara-hw/Fastino/issues/62),
+[#75](https://github.com/sinara-hw/Fastino/issues/75) and [#85](https://github.com/sinara-hw/Fastino/issues/85) respectively.
 ## Roadmap
 - Prototype serializer/deserializer on Kasli+Banker/Humpback
 - Measure RTIO/DMA/DRTIO throughput at 512b events
