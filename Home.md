@@ -15,6 +15,8 @@ Gateware development at [QUARTIQ/fastino](https://github.com/quartiq/fastino)
 - LEDs
 - No contention between configuration and data
 - Update rate on DAC masking: ~1 µs
+- Tempco <7ppm (2ppm reference, 0.1ppm DAC, 5ppm output amp divider)
+
 ## Components
 - HW specification/review/codesign/input
 - Phy layer of framed data at 1 Gb/s over multilane LVDS with slower return channel (1 EEM), serialization/deserialzation/framing
