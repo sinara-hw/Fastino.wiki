@@ -6,7 +6,7 @@ Design files (schematics, PCB layouts, BOMs) can be found at [Fastino/Releases](
 
 ## Specs
 - 32 channels, 3 M/s simultaneous, 16 bit, +-10 V DAC
-    - [AD5542ABCPZ](https://www.analog.com/media/en/technical-documentation/data-sheets/AD5512A_5542A.pdf) 1us settling time, >2.7 V
+    - [AD5542ABCPZ](https://www.analog.com/media/en/technical-documentation/data-sheets/AD5512A_5542A.pdf): 1us settling time
 - LEDs
 - Tempco <7ppm (2ppm reference, 0.1ppm DAC, 5ppm output amp divider)
 
